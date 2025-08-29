@@ -1,1 +1,41 @@
+# ---- Python (Backend) ----
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+*.log
+*.pot
+*.pyc
+
+# Virtual environments
 .env
+.venv
+env/
+venv/
+ENV/
+
+# ---- Node (Frontend) ----
+node_modules/
+dist/
+build/
+.npm/
+.yarn/
+.pnpm-store/
+
+# Vite
+*.local
+
+# ---- IDE / Editor ----
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ---- System ----
+.DS_Store
+Thumbs.db
+
+# ---- Docker ----
+*.pid
